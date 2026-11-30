@@ -1,3 +1,10 @@
 .env
-salida/
 node_modules/
+salidas/
+out/
+*.mp4
+*.mov
+historias/*/clips/
+historias/*/audio/
+historias/*/sfx/
+historias/*/capturas/

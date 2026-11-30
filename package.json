@@ -1,0 +1,26 @@
+{
+  "name": "redes-lite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Montador ligero de videos de historias de videojuegos (Remotion + ffmpeg)",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "studio": "remotion studio src/index.ts",
+    "normalizar": "node scripts/normalizar.mjs",
+    "contacto": "node scripts/contacto.mjs",
+    "corte": "node scripts/corte.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

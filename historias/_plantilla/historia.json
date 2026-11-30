@@ -1,0 +1,99 @@
+{
+  "titulo": "TÍTULO INTERNO DE LA HISTORIA",
+  "formato": "short",
+  "gancho": {
+    "frase": "FRASE CORTA DEL GANCHO",
+    "remate": "Remate",
+    "dato": "Dato o fecha verificados"
+  },
+  "audio": {
+    "voz": "audio/voz.mp3",
+    "velocidad": 1.3,
+    "musica": "audio/musica.mp3",
+    "volumenMusica": 0.12
+  },
+  "escenas": [
+    {
+      "tipo": "tarjeta",
+      "inicio": 0,
+      "fin": 4,
+      "texto": "Texto del guion",
+      "color": "#1b2a6b"
+    },
+    {
+      "tipo": "clip",
+      "inicio": 4,
+      "fin": 8,
+      "archivo": "clips/clip1.mp4",
+      "recorteInicio": 0,
+      "texto": "Texto si el clip dura más de 5 s (corto) u 8 s (largo)"
+    },
+    {
+      "tipo": "captura",
+      "inicio": 8,
+      "fin": 12,
+      "archivo": "capturas/captura1.png",
+      "overlays": [
+        {
+          "tipo": "circulo",
+          "x": 0.5,
+          "y": 0.4,
+          "inicio": 1
+        },
+        {
+          "tipo": "flecha",
+          "x": 0.5,
+          "y": 0.55,
+          "angulo": 90,
+          "inicio": 1.5
+        }
+      ],
+      "capitulo": "Solo en largos"
+    },
+    {
+      "tipo": "tarjeta",
+      "inicio": 12,
+      "fin": 16,
+      "texto": "Cifra clave",
+      "bn": true,
+      "overlays": [
+        {
+          "tipo": "contador",
+          "valor": 1000,
+          "inicio": 0.3
+        }
+      ]
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Ejemplo",
+      "inicio": 2.1,
+      "fin": 2.5,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 2.5,
+      "fin": 2.7
+    },
+    {
+      "texto": "palabras",
+      "inicio": 2.7,
+      "fin": 3.2
+    }
+  ],
+  "sfx": [
+    {
+      "archivo": "sfx/golpe.wav",
+      "tiempo": 0
+    },
+    {
+      "archivo": "sfx/whoosh.wav",
+      "tiempo": 3.85
+    }
+  ],
+  "cierre": {
+    "texto": "Texto de cierre"
+  }
+}

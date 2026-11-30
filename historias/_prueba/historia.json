@@ -1,0 +1,250 @@
+{
+  "titulo": "Prueba corta del montador",
+  "formato": "short",
+  "gancho": {
+    "frase": "PRUEBA DE MONTAJE",
+    "remate": "Todo es sintético",
+    "dato": "Material de prueba · 2026"
+  },
+  "audio": {
+    "voz": "audio/voz.wav",
+    "velocidad": 1
+  },
+  "escenas": [
+    {
+      "tipo": "tarjeta",
+      "inicio": 0,
+      "fin": 4,
+      "texto": "Escena uno: tarjeta de color",
+      "color": "#7a1fa2"
+    },
+    {
+      "tipo": "tarjeta",
+      "inicio": 4,
+      "fin": 8,
+      "texto": "Escena dos",
+      "cifra": "1.234",
+      "color": "#0b7a5a"
+    },
+    {
+      "tipo": "tarjeta",
+      "inicio": 8,
+      "fin": 12,
+      "texto": "Escena tres",
+      "color": "#b5541a",
+      "bn": false
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Esta",
+      "inicio": 0.4,
+      "fin": 0.67
+    },
+    {
+      "texto": "es",
+      "inicio": 0.7,
+      "fin": 0.98
+    },
+    {
+      "texto": "una",
+      "inicio": 1.01,
+      "fin": 1.28
+    },
+    {
+      "texto": "prueba",
+      "inicio": 1.31,
+      "fin": 1.58,
+      "clave": true
+    },
+    {
+      "texto": "del",
+      "inicio": 1.61,
+      "fin": 1.88
+    },
+    {
+      "texto": "montador",
+      "inicio": 1.91,
+      "fin": 2.19
+    },
+    {
+      "texto": "ligero.",
+      "inicio": 2.22,
+      "fin": 2.49
+    },
+    {
+      "texto": "Los",
+      "inicio": 2.52,
+      "fin": 2.79,
+      "clave": true
+    },
+    {
+      "texto": "subtítulos",
+      "inicio": 2.82,
+      "fin": 3.09
+    },
+    {
+      "texto": "salen",
+      "inicio": 3.12,
+      "fin": 3.4
+    },
+    {
+      "texto": "palabra",
+      "inicio": 3.43,
+      "fin": 3.7
+    },
+    {
+      "texto": "por",
+      "inicio": 3.73,
+      "fin": 4
+    },
+    {
+      "texto": "palabra",
+      "inicio": 4.03,
+      "fin": 4.31
+    },
+    {
+      "texto": "dentro",
+      "inicio": 4.34,
+      "fin": 4.61
+    },
+    {
+      "texto": "de",
+      "inicio": 4.64,
+      "fin": 4.91
+    },
+    {
+      "texto": "la",
+      "inicio": 4.94,
+      "fin": 5.21,
+      "clave": true
+    },
+    {
+      "texto": "zona",
+      "inicio": 5.24,
+      "fin": 5.52
+    },
+    {
+      "texto": "segura",
+      "inicio": 5.55,
+      "fin": 5.82
+    },
+    {
+      "texto": "del",
+      "inicio": 5.85,
+      "fin": 6.12
+    },
+    {
+      "texto": "cuadro.",
+      "inicio": 6.15,
+      "fin": 6.42
+    },
+    {
+      "texto": "Todo",
+      "inicio": 6.45,
+      "fin": 6.73
+    },
+    {
+      "texto": "este",
+      "inicio": 6.76,
+      "fin": 7.03
+    },
+    {
+      "texto": "material",
+      "inicio": 7.06,
+      "fin": 7.33,
+      "clave": true
+    },
+    {
+      "texto": "es",
+      "inicio": 7.36,
+      "fin": 7.63
+    },
+    {
+      "texto": "sintético",
+      "inicio": 7.66,
+      "fin": 7.94
+    },
+    {
+      "texto": "y",
+      "inicio": 7.97,
+      "fin": 8.24
+    },
+    {
+      "texto": "libre",
+      "inicio": 8.27,
+      "fin": 8.54
+    },
+    {
+      "texto": "de",
+      "inicio": 8.57,
+      "fin": 8.85
+    },
+    {
+      "texto": "derechos.",
+      "inicio": 8.88,
+      "fin": 9.15
+    },
+    {
+      "texto": "Fin",
+      "inicio": 9.18,
+      "fin": 9.45
+    },
+    {
+      "texto": "de",
+      "inicio": 9.48,
+      "fin": 9.75
+    },
+    {
+      "texto": "la",
+      "inicio": 9.78,
+      "fin": 10.06
+    },
+    {
+      "texto": "prueba",
+      "inicio": 10.09,
+      "fin": 10.36
+    },
+    {
+      "texto": "corta,",
+      "inicio": 10.39,
+      "fin": 10.66
+    },
+    {
+      "texto": "gracias",
+      "inicio": 10.69,
+      "fin": 10.96
+    },
+    {
+      "texto": "por",
+      "inicio": 10.99,
+      "fin": 11.27
+    },
+    {
+      "texto": "mirar.",
+      "inicio": 11.3,
+      "fin": 11.57
+    }
+  ],
+  "sfx": [
+    {
+      "archivo": "sfx/golpe.wav",
+      "tiempo": 0
+    },
+    {
+      "archivo": "sfx/whoosh.wav",
+      "tiempo": 3.85
+    },
+    {
+      "archivo": "sfx/whoosh.wav",
+      "tiempo": 7.85
+    },
+    {
+      "archivo": "sfx/golpe.wav",
+      "tiempo": 9.5
+    }
+  ],
+  "cierre": {
+    "texto": "Fin de la prueba"
+  }
+}

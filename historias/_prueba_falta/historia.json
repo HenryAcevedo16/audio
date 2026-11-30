@@ -1,0 +1,49 @@
+{
+  "titulo": "Prueba de archivos ausentes",
+  "formato": "short",
+  "gancho": {
+    "frase": "ARCHIVOS AUSENTES",
+    "remate": "No rompe el render",
+    "dato": "Prueba sintética"
+  },
+  "audio": {
+    "voz": "audio/voz.wav",
+    "velocidad": 1
+  },
+  "escenas": [
+    {
+      "tipo": "tarjeta",
+      "inicio": 0,
+      "fin": 3,
+      "texto": "Inicio"
+    },
+    {
+      "tipo": "clip",
+      "inicio": 3,
+      "fin": 6,
+      "archivo": "clips/no_existe.mp4"
+    },
+    {
+      "tipo": "captura",
+      "inicio": 6,
+      "fin": 9,
+      "archivo": "capturas/no_existe.png"
+    },
+    {
+      "tipo": "tarjeta",
+      "inicio": 9,
+      "fin": 12,
+      "texto": "Fin"
+    }
+  ],
+  "palabras": [],
+  "sfx": [
+    {
+      "archivo": "sfx/no_existe.wav",
+      "tiempo": 3
+    }
+  ],
+  "cierre": {
+    "texto": "Fin"
+  }
+}
