@@ -1,0 +1,35 @@
+=== PARTE 01 pausa=0.7 vel=1.05 ===
+[serious] Colter, mil ochocientos noventa y nueve. Nieve hasta las rodillas y una banda que huye con las manos vacías. Arthur Morgan no busca dinero.
+
+=== PARTE 02 pausa=0.8 vel=1.05 ===
+[serious] Busca a John Marston, que se perdió en la montaña.
+
+=== PARTE 03 pausa=0.9 vel=1.05 ===
+[serious] Si algo define a Arthur, es esto.
+
+=== PARTE 04 pausa=0.8 vel=1.05 ===
+[serious] Sale a buscar a John antes de preguntarse si vale la pena.
+
+=== PARTE 05 pausa=0.8 vel=1.05 ===
+[serious] Esa lealtad no apareció de la nada. Se la dieron, y él la devolvió durante más de veinte años. Esta es la historia de lo que le costó, y de lo que hace cuando por fin hace la cuenta.
+
+=== PARTE 06 pausa=0.8 vel=1.0 ===
+[serious] No necesitas conocer el juego para seguir esta historia. Si jugaste, ya sabes los hechos. Aquí importa lo que costaron.
+
+=== PARTE 07 pausa=0.8 vel=1.05 ===
+[serious] Antes de seguir, dos nombres.
+
+=== PARTE 08 pausa=0.8 vel=1.0 ===
+[serious] Dutch van der Linde dirige la banda. Habla de libertad, de un mundo sin ley, de una vida fuera del alcance del gobierno, y sabe hacer que otros lo crean. Hosea Matthews es su socio de siempre. Planea, calcula y sabe cuándo parar. Si Dutch es el fuego, Hosea es quien vigila que no se queme todo.
+
+=== PARTE 09 pausa=0.8 vel=1.05 ===
+[serious] Arthur era muy joven cuando lo recogieron. No tenía familia que lo esperase. Dutch y Hosea le dieron comida, un oficio y algo parecido a un hogar. A cambio, les dio todo lo que tenía.
+
+=== PARTE 10 pausa=0.8 vel=1.05 ===
+[serious] Hosea le enseñó a leer a la gente. A saber cuándo alguien miente, cuándo tiene miedo, cuándo está a punto de rendirse. Dutch le enseñó otra cosa: a creer que había algo mejor al final del camino.
+
+=== PARTE 11 pausa=0.8 vel=1.05 ===
+[serious] Con los años, Arthur se convirtió en el hombre al que Dutch le encarga lo difícil. Cobra, roba, pelea, guarda silencio. Y de noche escribe. En su diario dibuja paisajes, caras y recuerdos que no cuenta a nadie.
+
+=== PARTE 12 pausa=0.8 vel=1.05 ===
+[serious] Esa es la banda que llega a Colter. No es la que fue, aunque nadie lo diga.

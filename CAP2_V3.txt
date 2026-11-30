@@ -1,0 +1,44 @@
+=== PARTE 01 pausa=0.8 vel=1.0 ===
+[serious] Para entender Colter hay que volver unos días atrás. Blackwater. Un golpe grande, una ciudad entera de por medio y, de pronto, todo salió mal. Hubo muertos. La banda huyó hacia el norte, sin dinero y con la ley detrás.
+
+=== PARTE 02 pausa=0.8 vel=1.0 ===
+[serious] Lo que pasó dentro lo cuentan otros. Arthur no lo vio. Y eso importa: en Colter, cada uno tiene su versión, y la de Dutch siempre es la más segura.
+
+=== PARTE 03 pausa=0.8 vel=1.0 ===
+[serious] En el campamento hace frío y falta comida. Los hombres se miran. Nadie dice lo que todos piensan: el plan de Dutch ya no funciona. Arthur tampoco lo dice. Se levanta, se pone el abrigo y va a conseguir dinero.
+
+=== PARTE 04 pausa=0.8 vel=1.05 ===
+[serious] Porque la banda sigue necesitando dinero. Y alguien tiene que cobrarlo.
+
+=== PARTE 05 pausa=0.8 vel=1.0 ===
+[serious] En Valentine, un hombre llamado Thomas Downes se interpone en una pelea que no es suya. Es un gesto breve, de los que nadie recuerda. Arthur Morgan lo presencia. No sabe todavía que ese mismo nombre ya figura en las cuentas de Leopold Strauss.
+
+=== PARTE 06 pausa=0.8 vel=1.0 ===
+[serious] Strauss presta dinero a quien no tiene a dónde acudir. Cuando la deuda crece, no la cobra él. La cobra la banda, y la banda tiene un hombre para eso.
+
+=== PARTE 07 pausa=0.8 vel=1.05 ===
+[serious] Arthur cabalga hacia la granja sin prisa. Nada en el paisaje anuncia lo que va a hacer allí.
+
+=== PARTE 08 pausa=0.8 vel=0.92 ===
+[serious] Una deuda tiene cifras. Esta también tiene una casa, una mujer llamada Edith y un hijo, Archie. Lo que Arthur deja en esa granja no cabe en una columna de números. Se queda en la casa, y la familia seguirá allí cuando él se haya ido.
+
+=== PARTE 09 pausa=0.8 vel=0.92 ===
+[serious] Arthur vuelve a montar. En el campamento, Strauss recibirá su dinero. Esa casa recibirá otra cosa, que ningún libro de cuentas va a anotar.
+
+=== PARTE 10 pausa=0.8 vel=1.05 ===
+[serious] Pero Arthur no es solo el hombre que cobra. También es el hombre al que John Marston busca cuando se mete en problemas.
+
+=== PARTE 11 pausa=0.8 vel=1.05 ===
+[serious] John llegó a la banda siendo un niño. Arthur lo vio crecer, lo regañó, lo sacó de más líos de los que John admite. Se pelean, se insultan, se cubren las espaldas. Entre ellos, eso es cariño.
+
+=== PARTE 12 pausa=0.8 vel=1.05 ===
+[serious] John tiene una mujer, Abigail, y un hijo, Jack. Para Arthur, no son un asunto ajeno. Son la prueba de que alguien de esta banda todavía puede tener otra vida.
+
+=== PARTE 13 pausa=0.8 vel=1.05 ===
+[serious] No lo dice. Lo hace. Lo cubre, lo regaña y va a buscarlo cuando se pierde.
+
+=== PARTE 14 pausa=0.8 vel=1.05 ===
+[serious] Hay una frase que sirve para entender a Arthur: él cuida sin que se note.
+
+=== PARTE 15 pausa=0.8 vel=0.92 ===
+[serious] Y hubo una vida posible. Arthur lo sabe, porque la tuvo cerca.

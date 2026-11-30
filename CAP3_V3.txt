@@ -1,0 +1,56 @@
+=== PARTE 01 pausa=0.8 vel=0.92 ===
+[serious] Mary Linton es la mujer a la que quiso. La conoció antes de que la banda lo ocupara todo. Ella quería una vida tranquila, lejos de los caminos y de las armas. Él no pudo, o no quiso, dejar lo que tenía.
+
+=== PARTE 02 pausa=0.8 vel=0.92 ===
+[serious] Años después, Mary le escribe. Sus cartas no cuentan una historia nueva. Cuentan lo que pudo ser. Y Arthur las lee sabiendo que el tiempo ya no espera.
+
+=== PARTE 03 pausa=0.8 vel=1.0 ===
+[serious] Después de Colter, la banda se mueve. Primero Horseshoe Overlook, luego Clemens Point. En el camino llegan a Rhodes, un pueblo donde dos familias llevan años en guerra y Arthur y los suyos quedan metidos en medio.
+
+=== PARTE 04 pausa=0.8 vel=1.05 ===
+[serious] Ese tramo es breve. Lo que viene después, no.
+
+=== PARTE 05 pausa=0.8 vel=1.0 ===
+[serious] En Saint Denis, la banda se acerca a gente que no se deja usar. Dutch y Hosea hacen un trato con Angelo Bronte, un hombre que habla como amigo y actúa como dueño. Bronte pide favores. Y la banda, sin querer, le debe uno.
+
+=== PARTE 06 pausa=0.8 vel=1.0 ===
+[serious] Jack aparece en medio de esos favores. Arthur es quien va a recuperarlo. No hay discurso, no hay reproche. Solo un hombre que cruza una casa ajena para traer de vuelta a un niño que no es suyo.
+
+=== PARTE 07 pausa=0.8 vel=1.0 ===
+[serious] Poco después llega el golpe al banco de Saint Denis. Es la oportunidad que Dutch necesita. No sale como estaba planeado.
+
+=== PARTE 08 pausa=1.4 vel=0.92 ===
+[serious] Hosea muere.
+
+=== PARTE 09 pausa=2.2 vel=0.92 ===
+[serious] Lenny también.
+
+=== PARTE 10 pausa=0.8 vel=0.92 ===
+[serious] La banda no vuelve a ser la misma. Dutch tampoco.
+
+=== PARTE 11 pausa=0.8 vel=1.0 ===
+[serious] Después de Saint Denis viene Guarma. Una isla, un naufragio y una guerra que no es de la banda. Dutch toma decisiones que Arthur no reconoce. Habla igual que siempre, pero lo que hace va en otra dirección.
+
+=== PARTE 12 pausa=0.8 vel=0.92 ===
+[serious] Arthur lo nota. Y esta vez no lo calla del todo.
+
+=== PARTE 13 pausa=0.8 vel=0.92 ===
+[serious] Regresan al continente con el cansancio de quien ya no confía en lo que le prometen. Dutch sigue hablando de un último golpe. Arthur escucha, y por primera vez no le cree.
+
+=== PARTE 14 pausa=0.8 vel=0.92 ===
+[serious] Y es entonces cuando Arthur va al médico.
+
+=== PARTE 15 pausa=1.2 vel=0.92 ===
+[serious] Lo que le dicen no tiene arreglo.
+
+=== PARTE 16 pausa=1.2 vel=0.92 ===
+[serious] No hay tratamiento. Hay tiempo, y no se sabe cuánto.
+
+=== PARTE 17 pausa=0.9 vel=0.92 ===
+[serious] Arthur sale a la calle. El mundo sigue igual. La banda sigue igual.
+
+=== PARTE 18 pausa=1.6 vel=0.92 ===
+[serious] Pero él no.
+
+=== PARTE 19 pausa=1.5 vel=0.92 ===
+[serious] Durante más de veinte años, Arthur pagó lo que le pidieron. Ahora, por primera vez, tiene que decidir qué hace con lo que le queda.
