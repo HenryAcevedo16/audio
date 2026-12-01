@@ -1,0 +1,74 @@
+=== PARTE 01 pausa=0.8 vel=1.0 ===
+[serious] Antes de aprender a vivir fuera de la ley, Arthur Morgan ya sabía lo que era perder una familia.
+
+[serious] Nació en mil ochocientos sesenta y tres. Sus padres se llamaban Beatrice y Lyle Morgan. De su infancia se sabe muy poco.
+
+=== PARTE 02 pausa=0.9 vel=1.0 ===
+[serious] Su madre, Beatrice, murió cuando Arthur todavía era un niño. No se sabe de qué.
+
+[serious] Su padre, Lyle, era un delincuente de poca monta. En mil ochocientos setenta y cuatro lo arrestaron por hurto. Arthur tenía once años.
+
+[serious] Años después, Arthur recordó haber visto morir a su padre. No se sabe cómo ni cuándo ocurrió.
+
+=== PARTE 03 pausa=0.8 vel=1.0 ===
+[serious] Lo que sí se sabe es quiénes llegaron después.
+
+[serious] Hacia mil ochocientos setenta y ocho, cuando Arthur tenía unos catorce años, Dutch van der Linde y Hosea Matthews lo acogieron.
+
+[serious] Dutch le enseñó a leer. Arthur llegó a verlo como una figura paterna.
+
+=== PARTE 04 pausa=0.8 vel=1.0 ===
+[serious] Dutch defendía vivir libre de la ley y del Estado. Arthur adoptó esa manera de ver el mundo.
+
+[serious] Años más tarde, diría que llevaba unos veinte años con la banda.
+
+=== PARTE 05 pausa=1.8 vel=1.0 ===
+[serious] Pero la banda no fue lo único que Arthur quiso tener.
+
+=== PARTE 06 pausa=0.9 vel=1.0 ===
+[serious] En su juventud, Arthur tuvo un romance profundo con una mujer llamada Mary.
+
+[serious] Se sabe poco de aquellos años. No hay fecha de cuándo se conocieron ni de cuánto duró la relación.
+
+[serious] Lo que sí se sabe es por qué terminó.
+
+=== PARTE 07 pausa=0.9 vel=0.95 ===
+[serious] La vida delictiva de Arthur y la oposición de la familia de Mary terminaron por separarlos.
+
+[serious] Quererse no bastaba.
+
+=== PARTE 08 pausa=0.9 vel=0.95 ===
+[serious] Arthur ya había perdido a sus padres. Había encontrado una familia junto a Dutch y Hosea. Y había conocido el amor.
+
+[serious] Pero nada de eso explica todavía al hombre que aparece en el juego.
+
+=== PARTE 09 pausa=1.8 vel=0.95 ===
+[serious] Falta otra historia.
+
+[serious] Arthur Morgan también fue padre.
+
+=== PARTE 10 pausa=0.8 vel=1.0 ===
+[serious] Isaac era el hijo de Arthur Morgan.
+
+[serious] Su madre se llamaba Eliza y era camarera. Ella y Arthur tuvieron una relación.
+
+[serious] No hay fechas. No se sabe cuándo nació Isaac ni cuánto duró aquella relación.
+
+=== PARTE 11 pausa=0.9 vel=1.0 ===
+[serious] Lo que sí se sabe es que Arthur seguía en contacto con ellos. Los visitaba cada pocos meses y se quedaba varios días.
+
+=== PARTE 12 pausa=2.2 vel=0.95 ===
+[serious] Hasta que una vez llegó y encontró algo distinto frente a la casa.
+
+[serious] Dos cruces.
+
+=== PARTE 13 pausa=1.4 vel=0.95 ===
+[serious] Eliza e Isaac estaban muertos. Unos ladrones los habían asesinado por apenas diez dólares.
+
+=== PARTE 14 pausa=0.9 vel=0.95 ===
+[serious] Esa pérdida lo endureció. Y Arthur nunca llegó a enfrentarse realmente al dolor que le dejó.
+
+=== PARTE 15 pausa=1.0 vel=0.95 ===
+[serious] Detrás del hombre armado, leal a Dutch, hubo un padre que visitaba una casa cada pocos meses.
+
+[serious] ¿Qué hace un hombre con un dolor al que nunca llegó a enfrentarse?
