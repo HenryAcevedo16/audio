@@ -32,3 +32,8 @@ Objetivo V3: 2.200–2.700 palabras. Quedó corta a propósito: el resto del met
 
 ## Qué falta para cerrarlo
 Diálogos originales (Colter, Hosea, Downes, Guarma, médico) y las capturas del gameplay.
+- [V1] Arthur contrae la enfermedad al cobrar a Thomas Downes (una sola fuente: transcripción de otro video). Verificar en el juego antes de publicar; si falla, quitar la frase de CAP3/PARTE1 y la INTRO_F.
+- [V1] Infancia de Arthur (madre muerta, padre forajido que lo maltrataba, arrestado a los 11 y muerto poco después, recogido 3 años después por Dutch y Hosea): una sola fuente (transcripción de otro video). Verificar antes de publicar; cap. 1.
+- [V2] Verificado en reddead.fandom.com/es (Arthur Morgan): padre Lyle arrestado por hurto en 1874, Arthur de 11 años; Dutch y Hosea lo acogen hacia 1878 (14 años; nota: Hosea dijo ~13); el doctor concluye que contrajo la tuberculosis de Thomas Downes varios meses antes.
+- Corregido: NO aparece en la wiki que su padre lo maltratara ni que muriera poco después del arresto; se quitó del guion. (Cita de Arthur en la wiki: "Mi mamá murió cuando yo era niño, y mi papá... bueno, lo vi morir.")
+- Nombre: en la wiki es Mary Gillis de joven; el guion usa Mary Linton (apellido de casada). Decidir cuál usar.

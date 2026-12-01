@@ -10,7 +10,7 @@
 
 [serious] Dutch van der Linde dirige la banda. Habla de libertad. De un mundo sin ley. De una vida fuera del alcance del gobierno. Y sabe hacer que otros lo crean. Hosea Matthews es su socio de siempre. Planea. Calcula. Y sabe cuándo parar. Si Dutch es el fuego, Hosea es quien vigila que no se queme todo.
 
-[serious] Arthur era muy joven cuando lo recogieron. No tenía familia que lo esperase. Dutch y Hosea le dieron comida, un oficio y algo parecido a un hogar. A cambio, les dio todo lo que tenía.
+[serious] Arthur perdió a su madre siendo un niño. Su padre, un forajido de poca monta, fue arrestado cuando Arthur tenía once años. Arthur se quedó sin ninguno de los dos. Unos tres años más tarde, Dutch y Hosea lo acogieron. Le dieron comida, un oficio y algo parecido a un hogar. A cambio, les dio todo lo que tenía.
 
 [serious] Hosea le enseñó a leer a la gente. A saber cuándo alguien miente. Cuándo tiene miedo. Cuándo está a punto de rendirse. Dutch le enseñó otra cosa: a creer que había algo mejor al final del camino.
 
@@ -78,7 +78,7 @@
 
 [serious] Lo que le dicen no tiene arreglo.
 
-[serious] No hay tratamiento. Hay tiempo, y no se sabe cuánto.
+[serious] No hay tratamiento. Hay tiempo, y no se sabe cuánto. Y esa enfermedad la contrajo de Thomas Downes, el hombre al que fue a cobrar.
 
 [serious] Arthur sale a la calle. El mundo sigue igual. La banda sigue igual.
 

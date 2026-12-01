@@ -44,7 +44,7 @@
 [serious] Lo que le dicen no tiene arreglo.
 
 === PARTE 16 pausa=1.2 vel=0.92 ===
-[serious] No hay tratamiento. Hay tiempo, y no se sabe cuánto.
+[serious] No hay tratamiento. Hay tiempo, y no se sabe cuánto. Y esa enfermedad la contrajo de Thomas Downes, el hombre al que fue a cobrar.
 
 === PARTE 17 pausa=0.9 vel=0.92 ===
 [serious] Arthur sale a la calle. El mundo sigue igual. La banda sigue igual.
