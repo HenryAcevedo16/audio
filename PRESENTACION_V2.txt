@@ -1,0 +1,9 @@
+=== PARTE 01 pausa=1.0 vel=1.0 ===
+[serious] Arthur Morgan es un forajido. Violento. Criado entre delincuentes. Y leal a los suyos por encima de casi todo.
+[serious] Así lo conocimos en Red Dead Redemption 2, el juego de Rockstar Games.
+=== PARTE 02 pausa=1.0 vel=1.0 ===
+[serious] Pero detrás de aquel sombrero gastado y de su revólver hay una historia que empezó mucho antes.
+[serious] Una infancia marcada por la pérdida. Un amor que no pudo conservar. Y una familia por la que estuvo dispuesto a entregarlo todo.
+=== PARTE 03 pausa=1.4 vel=0.95 ===
+[serious] Esa historia no comienza en las montañas nevadas de Colter.
+[serious] Comienza cuando Arthur todavía era un niño.
