@@ -68,3 +68,8 @@ Se superpone a la pausa de 1,8 s al final de PARTE 09 («Falta otra historia. Ar
 - Silencios: usar las pausas del guion (`pausa=`) como punto de partida; ChatGPT las corrige al oído.
 - HyperFrames: proponer para las capas [Código] (nombres, cruces, tarjetas); la prueba corta de calidad va primero.
 - No confirmado: contenido exacto de video-intro, cinemáticas y gameplay; si la escena de las dos cruces es jugable; datos [V1] de GUION_PARTE1_NOTAS.md.
+
+## Marcas medidas por Codex en cap1.wav (pendientes de validar de oído)
+- 04→05: 00:51,77–00:52,60 (0,82 s) · 08→09: 01:27,34–01:28,25 (0,91 s). No sirven de hueco para tarjeta.
+- 05→06: 00:55,12–00:56,99 (~1,87 s) → Tarjeta II. 09→10: 01:31,49–01:33,35 (~1,87 s) → Tarjeta III.
+- Decisión propuesta por Claude: tarjetas de 3 s; alargar cada pausa ~1,13 s sosteniendo música/ambiente (el cap suma ~2:21,7). Emil decide la colocación final.
