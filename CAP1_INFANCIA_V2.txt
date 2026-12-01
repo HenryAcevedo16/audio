@@ -6,14 +6,14 @@
 === PARTE 02 pausa=0.9 vel=1.0 ===
 [serious] Su madre, Beatrice, murió cuando Arthur todavía era un niño. No se sabe de qué.
 
-[serious] Su padre, Lyle, era un delincuente de poca monta. En mil ochocientos setenta y cuatro lo arrestaron por hurto. Arthur tenía once años.
+[serious] Su padre, Lyle, era un delincuente. En mil ochocientos setenta y cuatro lo arrestaron por hurto. Arthur tenía once años.
 
 [serious] Años después, Arthur recordó haber visto morir a su padre. No se sabe cómo ni cuándo ocurrió.
 
 === PARTE 03 pausa=0.8 vel=1.0 ===
 [serious] Lo que sí se sabe es quiénes llegaron después.
 
-[serious] Hacia mil ochocientos setenta y ocho, cuando Arthur tenía unos catorce años, Dutch van der Linde y Hosea Matthews lo acogieron.
+[serious] Cuando Arthur era todavía un adolescente, Dutch van der Linde y Hosea Matthews lo acogieron.
 
 [serious] Dutch le enseñó a leer. Arthur llegó a verlo como una figura paterna.
 
