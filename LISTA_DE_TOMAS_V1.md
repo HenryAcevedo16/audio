@@ -33,8 +33,8 @@ Leyenda: [A confirmar] = hay que mirar el material antes de fijar la toma. [Cód
 | 03 | «Dutch le enseñó a leer» | Cinemática de Dutch [A confirmar] | Disolvencia |
 | 04 | Libre de la ley; «unos veinte años con la banda» | Cinemática de Dutch o campamento [A confirmar] | Disolvencia |
 
-## Tarjeta II — «El amor que no pudo conservar» (entra antes de PARTE 05)
-Sugerencia: superponer la tarjeta durante la pausa de 1,8 s del final de PARTE 04/inicio de 05 para no alargar el video. [Decisión de Emil]
+## Tarjeta II — «El amor que no pudo conservar» (entra DESPUÉS de PARTE 05)
+La pausa `pausa=1.8` pertenece al final de PARTE 05 («Pero la banda no fue lo único que Arthur quiso tener.»): la tarjeta II se superpone a esa pausa y Mary entra en PARTE 06. Medido por Codex en los puntos 04→05 y 08→09: 0,82 s y 0,91 s, no los 1,8 s. [Decisión de Emil]
 
 ## Capítulo II (PARTES 05–08)
 
@@ -47,8 +47,8 @@ Sugerencia: superponer la tarjeta durante la pausa de 1,8 s del final de PARTE 0
 | 08 | «perdió a sus padres… familia… amor» | Repaso rápido: foto joven → foto grupo → plano de Arthur | Disolvencias 0,5 s |
 | 08 | «nada de eso explica todavía al hombre del juego» | Arthur del juego, plano medio [A confirmar] | Zoom lento |
 
-## Tarjeta III — «El hijo que perdió» (entra antes de PARTE 09)
-Mismo criterio: durante la pausa de 1,8 s.
+## Tarjeta III — «El hijo que perdió» (entra DESPUÉS de PARTE 09)
+Se superpone a la pausa de 1,8 s al final de PARTE 09 («Falta otra historia. Arthur Morgan también fue padre.»).
 
 ## Capítulo III (PARTES 09–15)
 
@@ -64,7 +64,7 @@ Mismo criterio: durante la pausa de 1,8 s.
 | 15 | «¿Qué hace un hombre con un dolor…?» | Negro final con música sosteniendo | Fundido a negro |
 
 ## Notas para quien ejecute
-- El cap 1 es un solo audio de 2:19 que contiene los tres capítulos: las tarjetas II y III van en las fronteras de PARTE 04→05 y 08→09, no al inicio del archivo.
+- El cap 1 es un solo audio de 2:19 que contiene los tres capítulos: las tarjetas II y III van tras PARTE 05 y tras PARTE 09 (donde ya hay pausa de 1,8 s), no al inicio del archivo.
 - Silencios: usar las pausas del guion (`pausa=`) como punto de partida; ChatGPT las corrige al oído.
 - HyperFrames: proponer para las capas [Código] (nombres, cruces, tarjetas); la prueba corta de calidad va primero.
 - No confirmado: contenido exacto de video-intro, cinemáticas y gameplay; si la escena de las dos cruces es jugable; datos [V1] de GUION_PARTE1_NOTAS.md.
