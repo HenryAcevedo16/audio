@@ -1,0 +1,44 @@
+=== PARTE 01 pausa=0.9 vel=1.0 ===
+[serious] Meses después, la banda llega a Saint Denis, una ciudad grande, con un banco todavía mayor.
+
+[serious] Dutch quiere un último golpe.
+
+=== PARTE 02 pausa=0.9 vel=1.0 ===
+[serious] Hosea, su mejor amigo, le dice que no le parece bien. Dutch no lo escucha.
+
+=== PARTE 03 pausa=0.9 vel=1.0 ===
+[serious] Antes del banco, Dutch mata a Angelo Bronte, un poderoso criminal de la ciudad. A Arthur y a John les impresiona cómo lo hace.
+
+=== PARTE 04 pausa=0.9 vel=1.0 ===
+[serious] Después va el golpe al banco. Sale mal.
+
+=== PARTE 05 pausa=1.4 vel=0.95 ===
+[serious] Hosea muere.
+
+=== PARTE 06 pausa=2.2 vel=0.95 ===
+[serious] Lenny también.
+
+=== PARTE 07 pausa=0.9 vel=1.0 ===
+[serious] La banda huye en un barco. Una tormenta lo hunde. Arthur cae al mar y despierta en la costa de Guarma, una isla del Caribe.
+
+=== PARTE 08 pausa=0.9 vel=1.0 ===
+[serious] Guarma tiene plantaciones de azúcar y un coronel que las dirige. Arthur termina destruyendo su torre.
+
+[serious] Después la banda se va.
+
+=== PARTE 09 pausa=1.0 vel=0.95 ===
+[serious] De vuelta en tierra firme, Arthur tose cada vez más. Hasta que un ataque lo derriba.
+
+=== PARTE 10 pausa=1.4 vel=0.95 ===
+[serious] Un médico le dice lo que tiene. Tuberculosis. Terminal.
+
+=== PARTE 11 pausa=1.0 vel=0.95 ===
+[serious] Arthur piensa en Thomas Downes. En su diario escribe que la paliza que le dio fue lo que lo mató a él. Es lo que Arthur cree. El juego no lo confirma.
+
+=== PARTE 12 pausa=1.0 vel=0.95 ===
+[serious] Toda su vida había cobrado deudas ajenas.
+
+[serious] Ahora le tocaba la suya.
+
+=== PARTE 13 pausa=1.0 vel=0.95 ===
+[serious] ¿Qué hace un hombre con el tiempo que le queda, cuando ya se lo dio todo a otro?
