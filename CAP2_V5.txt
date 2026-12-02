@@ -10,34 +10,39 @@
 [serious] La banda se refugia en Colter, un pueblo minero abandonado en las montañas. Hace frío y falta comida.
 
 === PARTE 04 pausa=0.9 vel=1.0 ===
-[serious] Entonces John Marston desaparece.
+[serious] John Marston había llegado a la banda de niño. Dutch lo acogió cuando tenía doce años. Él y Arthur eran los protegidos de Dutch.
 
-[serious] Arthur sale a buscarlo y lo encuentra malherido, con la cara marcada después del ataque de unos lobos.
+[serious] En Colter, John desaparece.
 
-=== PARTE 05 pausa=1.2 vel=1.0 ===
-[serious] Así es Arthur. Cuando alguien de la banda se pierde, él es quien sale a buscarlo.
+=== PARTE 05 pausa=0.9 vel=1.0 ===
+[serious] Abigail le pide a Arthur que lo busque. Arthur se niega.
 
-=== PARTE 06 pausa=0.8 vel=1.0 ===
-[serious] Pero Arthur también hace otro trabajo, el que nadie quiere.
+[serious] Es Hosea quien lo convence.
 
-[serious] La banda necesita dinero. Y una de las maneras de conseguirlo es Leopold Strauss, un prestamista. Cuando alguien no puede pagar, Arthur va a cobrar.
+=== PARTE 06 pausa=1.2 vel=1.0 ===
+[serious] Arthur y Javier lo encuentran herido, atacado por lobos. Arthur los espanta mientras Javier se lleva a John a caballo.
 
 === PARTE 07 pausa=0.8 vel=1.0 ===
+[serious] Arthur no hacía solo ese trabajo. También hacía el que nadie quería.
+
+[serious] La banda necesita dinero. Una de las maneras de conseguirlo es Leopold Strauss, un prestamista. Cuando alguien no puede pagar, Arthur va a cobrar.
+
+=== PARTE 08 pausa=0.8 vel=1.0 ===
 [serious] Uno de esos deudores se llama Thomas Downes. Tiene un rancho, una esposa, Edith, y un hijo, Archie.
 
 [serious] No puede pagar.
 
-=== PARTE 08 pausa=1.0 vel=0.95 ===
+=== PARTE 09 pausa=1.0 vel=0.95 ===
 [serious] Arthur va hasta su casa. Downes dice que no tiene el dinero, y Arthur lo golpea.
 
 [serious] Downes tose sangre mientras lo golpean.
 
-=== PARTE 09 pausa=1.2 vel=0.95 ===
+=== PARTE 10 pausa=1.2 vel=0.95 ===
 [serious] Edith le explica que su marido está enfermo. Arthur se va.
 
 [serious] Más tarde, la familia culpará a Arthur de la muerte de Thomas.
 
-=== PARTE 10 pausa=1.4 vel=0.95 ===
+=== PARTE 11 pausa=1.4 vel=0.95 ===
 [serious] Guarda ese nombre: Thomas Downes.
 
 [serious] Volverá.

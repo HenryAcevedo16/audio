@@ -4,15 +4,19 @@
 [serious] Dutch quiere un último golpe.
 
 === PARTE 02 pausa=0.9 vel=1.0 ===
-[serious] Hosea, su mejor amigo, le dice que no le parece bien. Dutch no lo escucha.
+[serious] Antes hay que quitarse de encima a Angelo Bronte, un poderoso criminal de la ciudad. La banda lo vota.
+
+[serious] Hosea se opone. Arthur vota a favor.
 
 === PARTE 03 pausa=0.9 vel=1.0 ===
-[serious] Antes del banco, Dutch mata a Angelo Bronte, un poderoso criminal de la ciudad. A Arthur y a John les impresiona cómo lo hace.
+[serious] Dutch mata a Bronte. A Arthur y a John les impresiona cómo lo hace.
 
 === PARTE 04 pausa=0.9 vel=1.0 ===
 [serious] Después va el golpe al banco. Sale mal.
 
 === PARTE 05 pausa=1.4 vel=0.95 ===
+[serious] El agente Pinkerton Andrew Milton captura a Hosea y lo mata delante de Dutch.
+
 [serious] Hosea muere.
 
 === PARTE 06 pausa=2.2 vel=0.95 ===
