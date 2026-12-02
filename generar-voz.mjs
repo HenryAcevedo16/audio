@@ -70,6 +70,14 @@ if (bloques.length === 0) {
   }
   bloques = trozos.map((texto, i) => ({ n: String(i + 1).padStart(2, "0"), texto, pausa: PAUSA, vel: SPEED }));
 }
+// Un pedido a la voz por párrafo (POR_PARRAFO=0 lo desactiva): los textos cortos salen más
+// estables y sin palabras de más. La pausa de la parte se aplica tras su último párrafo.
+if (process.env.POR_PARRAFO !== "0") {
+  bloques = bloques.flatMap((b) => {
+    const ps = b.texto.split(/\n+/).map((p) => p.trim()).filter(Boolean);
+    return ps.map((texto, i) => ({ n: ps.length > 1 ? `${b.n}_${i + 1}` : b.n, texto, pausa: i < ps.length - 1 ? PAUSA : b.pausa, vel: b.vel }));
+  });
+}
 if (bloques.length === 0) {
   console.error("El archivo está vacío: " + entrada);
   process.exit(1);
